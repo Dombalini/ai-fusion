@@ -5,12 +5,5 @@ import Image from "next/image";
 
 export default function Home() {
     const { setTheme } = useTheme();
-    return (
-        <div>
-            <h1>Hello World</h1>
-            <Button>Click me fo more info</Button>
-            <Button onClick={() => setTheme("dark")}>Dark Mode</Button>
-            <Button onClick={() => setTheme("light")}>Light Mode</Button>
-        </div>
-    );
+    return <div>Hello World!!!</div>;
 }
